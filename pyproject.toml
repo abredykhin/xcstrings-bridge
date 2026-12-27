@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xcstrings-bridge"
+version = "0.1.0"
+description = "Canonicalize Xcode String Catalogs (.xcstrings) for git and compile them into Android XML string resources."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Anton Bredykhin", email = "1122984+abredykhin@users.noreply.github.com" },
+]
+keywords = ["xcode", "xcstrings", "android", "localization", "i18n", "strings-xml", "ios"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Internationalization",
+  "Topic :: Software Development :: Localization",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/abredykhin/xcstrings-bridge"
+Repository = "https://github.com/abredykhin/xcstrings-bridge"
+Issues = "https://github.com/abredykhin/xcstrings-bridge/issues"
+
+[project.scripts]
+xcstrings-bridge = "xcstrings_bridge.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
